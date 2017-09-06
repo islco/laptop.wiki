@@ -1,6 +1,4 @@
-# Working with pipenv
-
-[Pipfile](https://github.com/pypa/pipfile) is a new standard for defining requirements that are installed via pip. With a more robust definition format, Pipfile allows you to specify development and default requirements in one file, avoiding the need to have multiple /requirements.txt/ files. In addition, it provides a way to lock ranges of requirements down to defined versions for the purpose of testing and deployment.
+[Pipfile](https://github.com/pypa/pipfile) is a new standard for defining requirements that are installed via pip. With a more robust definition format, Pipfile allows you to specify development and default requirements in one file, avoiding the need to have multiple _requirements.txt_ files. In addition, it provides a way to lock ranges of requirements down to defined versions for the purpose of testing and deployment.
 
 [pipenv](http://pipenv.org) is a tool that wraps a number of Python packaging and dependency components: Pipfile, pip, and virtualenv.
 
@@ -20,7 +18,7 @@ pipsi install pipenv
 ```
 
 ## Installing requirements
-To install the requirements for a project, run `pipenv install`. The installation process will first look for /Pipfile.lock/, then /Pipfile/, and finally fall back to converting /requirements.txt/ to a /Pipfile/. Once a /Pipfile/ has been created, pipenv will ignore /requirements.txt/.
+To install the requirements for a project, run `pipenv install`. The installation process will first look for _Pipfile.lock_, then _Pipfile_, and finally fall back to converting _requirements.txt_ to a _Pipfile_. Once a _Pipfile_ has been created, pipenv will ignore _requirements.txt_.
 
 ## Working with pipenv
 pipenv takes care of the management of your virtual environment. You can issue individual commands that execute within the managed environment, or you can use a virtualenvwrapper-like experience with the pipenv shell.
