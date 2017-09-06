@@ -5,7 +5,9 @@
 ## Installing pipenv
 We can do this the easy way:
 
-`pip install pipenv`
+```
+pip install pipenv
+```
 
 Or the less easy way:
 
@@ -25,7 +27,9 @@ pipenv takes care of the management of your virtual environment. You can issue i
 
 To run an individual command:
 
-`pipenv run <command>`
+```
+pipenv run <command>
+```
 
 This will initialize the virtual environment, run the command, and deactivate the environment.
 
