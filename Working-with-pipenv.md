@@ -9,14 +9,18 @@ We can do this the easy way:
 pip install pipenv
 ```
 
-Or the less easy way:
+Or the less easy way but more fun way, start by uninstalling every Python thing you have on your system. Then:
 
 ```
+brew install python3
+ln -s /usr/local/bin/python3 /usr/local/bin/python
+ln -s /usr/local/bin/pip3 /usr/local/bin/pip
+
 pip install pipsi
-<potentially some magic to fix a broken pipsi install>
-<ponentially some bash/zsh configuration to find binaries>
+sed -i '' 's@/usr/local/opt/python3/bin/python3.6@'"$HOME"'/.local/venvs/pipsi/bin/python@' `which pipsi`
+
 pipsi install pipenv
-<maybe install pew>
+pipsi install pew
 ```
 
 ## Installing requirements
