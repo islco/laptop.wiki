@@ -3,24 +3,11 @@
 [pipenv](http://pipenv.org) is a tool that wraps a number of Python packaging and dependency components: Pipfile, pip, and virtualenv.
 
 ## Installing pipenv
-We can do this the easy way:
+
+It's so easy:
 
 ```
-pip install pipenv
-```
-
-Or the less easy way but more fun way, start by uninstalling every Python thing you have on your system. Then:
-
-```
-brew install python3
-ln -s /usr/local/bin/python3 /usr/local/bin/python
-ln -s /usr/local/bin/pip3 /usr/local/bin/pip
-
-pip install pipsi
-sed -i '' 's@/usr/local/opt/python3/bin/python3.6@'"$HOME"'/.local/venvs/pipsi/bin/python@' `which pipsi`
-
-pipsi install pipenv
-pipsi install pew
+brew install pipenv
 ```
 
 ## Installing requirements
